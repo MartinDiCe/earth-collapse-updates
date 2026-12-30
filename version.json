@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.16.1",
+      "version": "0.17",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Versión disponible en itch.io.",
-        "en": "Current release on itch.io."
+        "es": "Historia reúne el prólogo y las seis cinemáticas de campaña. Hay nuevas escenas de evacuación, edificios más grandes y un aviso de actualizaciones en el inicio.",
+        "en": "Story brings together the prologue and six campaign films. See the new evacuations, larger buildings and an update notice on the home screen."
       }
     },
     "windows-x64": {
-      "version": "0.16.1",
+      "version": "0.17",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Versión disponible en itch.io.",
-        "en": "Current release on itch.io."
+        "es": "Historia reúne el prólogo y las seis cinemáticas de campaña. Hay nuevas escenas de evacuación, edificios más grandes y un aviso de actualizaciones en el inicio.",
+        "en": "Story brings together the prologue and six campaign films. See the new evacuations, larger buildings and an update notice on the home screen."
       }
     }
   }
