@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.22",
+      "version": "0.23",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "En LAN ya pueden jugar de 2 a 4 personas con hasta 4 IA, en cooperativo o todos contra todos. Probá Cañón · Recursos ×4 para tener más cristales y químicos cerca de cada base. Para conectarse, todos deben actualizar a la 0.22.",
-        "en": "LAN now supports 2–4 players and up to 4 AI opponents in co-op or free-for-all. Try Canyon · Resources ×4 for extra crystals and chemicals near each base. Everyone must update to 0.22 before joining."
+        "es": "Velocidad y reservas configurables en LAN y Versus IA. Patrulla desde el minimapa, retirada con fuego de cobertura y mejoras en la fabricación de tanques. Pantalla completa y selección rectangular en PC. Progreso de campaña y sonidos en los menús. Actualicen todos antes de jugar en LAN.",
+        "en": "Adjust match speed and reserves in LAN and VS AI. Patrol from the minimap, fire while withdrawing and enjoy smoother tank production. Fullscreen and rectangle selection on PC. Campaign progression and menu sounds. All LAN players must update."
       }
     },
     "windows-x64": {
-      "version": "0.22",
+      "version": "0.23",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "En LAN ya pueden jugar de 2 a 4 personas con hasta 4 IA, en cooperativo o todos contra todos. Probá Cañón · Recursos ×4 para tener más cristales y químicos cerca de cada base. Para conectarse, todos deben actualizar a la 0.22.",
-        "en": "LAN now supports 2–4 players and up to 4 AI opponents in co-op or free-for-all. Try Canyon · Resources ×4 for extra crystals and chemicals near each base. Everyone must update to 0.22 before joining."
+        "es": "Velocidad y reservas configurables en LAN y Versus IA. Patrulla desde el minimapa, retirada con fuego de cobertura y mejoras en la fabricación de tanques. Pantalla completa y selección rectangular en PC. Progreso de campaña y sonidos en los menús. Actualicen todos antes de jugar en LAN.",
+        "en": "Adjust match speed and reserves in LAN and VS AI. Patrol from the minimap, fire while withdrawing and enjoy smoother tank production. Fullscreen and rectangle selection on PC. Campaign progression and menu sounds. All LAN players must update."
       }
     }
   }
