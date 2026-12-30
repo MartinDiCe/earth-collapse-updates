@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.21",
+      "version": "0.21.1",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Dos nuevas misiones humanas. Rescatá al capitán White en Bajo la superficie y descubrí el Proyecto Érebo en Ecos del abismo. Recuperá el exoesqueleto, infiltrate con camuflaje óptico y escapá con el núcleo. Nuevas escenas 3D, voces y subtítulos.",
-        "en": "Two new human missions. Rescue Captain White in Beneath the Surface and uncover Project Erebus in Echoes of the Abyss. Recover the exosuit, infiltrate the mine under optical camouflage and escape with the core. New 3D scenes, voice acting and subtitles."
+        "es": "Rediseñamos el laboratorio del Proyecto Érebo en la misión 5. Los escáneres recorren a los Ignitérreos sobre las nuevas mesas de experimentación. Al retirar el núcleo, se apagan los monitores y se abren las cámaras de contención.",
+        "en": "Explore the redesigned Project Erebus lab in Mission 5. Scanners sweep over the Igniterreans on new examination tables. Removing the core shuts down the monitors and opens the containment chambers."
       }
     },
     "windows-x64": {
-      "version": "0.21",
+      "version": "0.21.1",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Dos nuevas misiones humanas. Rescatá al capitán White en Bajo la superficie y descubrí el Proyecto Érebo en Ecos del abismo. Recuperá el exoesqueleto, infiltrate con camuflaje óptico y escapá con el núcleo. Nuevas escenas 3D, voces y subtítulos.",
-        "en": "Two new human missions. Rescue Captain White in Beneath the Surface and uncover Project Erebus in Echoes of the Abyss. Recover the exosuit, infiltrate the mine under optical camouflage and escape with the core. New 3D scenes, voice acting and subtitles."
+        "es": "Rediseñamos el laboratorio del Proyecto Érebo en la misión 5. Los escáneres recorren a los Ignitérreos sobre las nuevas mesas de experimentación. Al retirar el núcleo, se apagan los monitores y se abren las cámaras de contención.",
+        "en": "Explore the redesigned Project Erebus lab in Mission 5. Scanners sweep over the Igniterreans on new examination tables. Removing the core shuts down the monitors and opens the containment chambers."
       }
     }
   }
