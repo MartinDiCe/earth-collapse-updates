@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.20.1",
+      "version": "0.21",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Ahora podés extender tu base desde edificios terminados. Al elegir una obra, la línea turquesa muestra hasta dónde llega tu zona de construcción. Los Ignitérreos pueden encadenar obeliscos más allá del límite inicial.",
-        "en": "Expand your base from completed structures. When placing a building, a turquoise line marks the edge of your construction area. Igniterreans can chain obelisks beyond the original perimeter."
+        "es": "Dos nuevas misiones humanas. Rescatá al capitán White en Bajo la superficie y descubrí el Proyecto Érebo en Ecos del abismo. Recuperá el exoesqueleto, infiltrate con camuflaje óptico y escapá con el núcleo. Nuevas escenas 3D, voces y subtítulos.",
+        "en": "Two new human missions. Rescue Captain White in Beneath the Surface and uncover Project Erebus in Echoes of the Abyss. Recover the exosuit, infiltrate the mine under optical camouflage and escape with the core. New 3D scenes, voice acting and subtitles."
       }
     },
     "windows-x64": {
-      "version": "0.20.1",
+      "version": "0.21",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Ahora podés extender tu base desde edificios terminados. Al elegir una obra, la línea turquesa muestra hasta dónde llega tu zona de construcción. Los Ignitérreos pueden encadenar obeliscos más allá del límite inicial.",
-        "en": "Expand your base from completed structures. When placing a building, a turquoise line marks the edge of your construction area. Igniterreans can chain obelisks beyond the original perimeter."
+        "es": "Dos nuevas misiones humanas. Rescatá al capitán White en Bajo la superficie y descubrí el Proyecto Érebo en Ecos del abismo. Recuperá el exoesqueleto, infiltrate con camuflaje óptico y escapá con el núcleo. Nuevas escenas 3D, voces y subtítulos.",
+        "en": "Two new human missions. Rescue Captain White in Beneath the Surface and uncover Project Erebus in Echoes of the Abyss. Recover the exosuit, infiltrate the mine under optical camouflage and escape with the core. New 3D scenes, voice acting and subtitles."
       }
     }
   }
