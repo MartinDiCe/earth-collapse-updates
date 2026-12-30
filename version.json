@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.20",
+      "version": "0.20.1",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Escaramuzas LAN con combate, construcción y economía. Jugá un duelo, cooperativo o todos contra todos con hasta dos IA y cuatro dificultades. Dos mapas nuevos y niebla de guerra. En campaña y contra IA, escribí show map en el chat para revelar el terreno. Ambos jugadores necesitan actualizar.",
-        "en": "LAN skirmishes with combat, construction and resources. Duel, team up or play free-for-all with up to two AI opponents and four difficulties. Two new maps and fog of war. In campaign or local VS AI, type show map in chat to reveal the terrain. Both players need to update."
+        "es": "Ahora podés extender tu base desde edificios terminados. Al elegir una obra, la línea turquesa muestra hasta dónde llega tu zona de construcción. Los Ignitérreos pueden encadenar obeliscos más allá del límite inicial.",
+        "en": "Expand your base from completed structures. When placing a building, a turquoise line marks the edge of your construction area. Igniterreans can chain obelisks beyond the original perimeter."
       }
     },
     "windows-x64": {
-      "version": "0.20",
+      "version": "0.20.1",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Escaramuzas LAN con combate, construcción y economía. Jugá un duelo, cooperativo o todos contra todos con hasta dos IA y cuatro dificultades. Dos mapas nuevos y niebla de guerra. En campaña y contra IA, escribí show map en el chat para revelar el terreno. Ambos jugadores necesitan actualizar.",
-        "en": "LAN skirmishes with combat, construction and resources. Duel, team up or play free-for-all with up to two AI opponents and four difficulties. Two new maps and fog of war. In campaign or local VS AI, type show map in chat to reveal the terrain. Both players need to update."
+        "es": "Ahora podés extender tu base desde edificios terminados. Al elegir una obra, la línea turquesa muestra hasta dónde llega tu zona de construcción. Los Ignitérreos pueden encadenar obeliscos más allá del límite inicial.",
+        "en": "Expand your base from completed structures. When placing a building, a turquoise line marks the edge of your construction area. Igniterreans can chain obelisks beyond the original perimeter."
       }
     }
   }
