@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.21.1",
+      "version": "0.22",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Rediseñamos el laboratorio del Proyecto Érebo en la misión 5. Los escáneres recorren a los Ignitérreos sobre las nuevas mesas de experimentación. Al retirar el núcleo, se apagan los monitores y se abren las cámaras de contención.",
-        "en": "Explore the redesigned Project Erebus lab in Mission 5. Scanners sweep over the Igniterreans on new examination tables. Removing the core shuts down the monitors and opens the containment chambers."
+        "es": "En LAN ya pueden jugar de 2 a 4 personas con hasta 4 IA, en cooperativo o todos contra todos. Probá Cañón · Recursos ×4 para tener más cristales y químicos cerca de cada base. Para conectarse, todos deben actualizar a la 0.22.",
+        "en": "LAN now supports 2–4 players and up to 4 AI opponents in co-op or free-for-all. Try Canyon · Resources ×4 for extra crystals and chemicals near each base. Everyone must update to 0.22 before joining."
       }
     },
     "windows-x64": {
-      "version": "0.21.1",
+      "version": "0.22",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Rediseñamos el laboratorio del Proyecto Érebo en la misión 5. Los escáneres recorren a los Ignitérreos sobre las nuevas mesas de experimentación. Al retirar el núcleo, se apagan los monitores y se abren las cámaras de contención.",
-        "en": "Explore the redesigned Project Erebus lab in Mission 5. Scanners sweep over the Igniterreans on new examination tables. Removing the core shuts down the monitors and opens the containment chambers."
+        "es": "En LAN ya pueden jugar de 2 a 4 personas con hasta 4 IA, en cooperativo o todos contra todos. Probá Cañón · Recursos ×4 para tener más cristales y químicos cerca de cada base. Para conectarse, todos deben actualizar a la 0.22.",
+        "en": "LAN now supports 2–4 players and up to 4 AI opponents in co-op or free-for-all. Try Canyon · Resources ×4 for extra crystals and chemicals near each base. Everyone must update to 0.22 before joining."
       }
     }
   }
