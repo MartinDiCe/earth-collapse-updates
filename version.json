@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.17",
+      "version": "0.18",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Historia reúne el prólogo y las seis cinemáticas de campaña. Hay nuevas escenas de evacuación, edificios más grandes y un aviso de actualizaciones en el inicio.",
-        "en": "Story brings together the prologue and six campaign films. See the new evacuations, larger buildings and an update notice on the home screen."
+        "es": "Elegí tu país en campaña y llevá su bandera en las unidades humanas. Investigá armamento y habilidades en edificios separados, dirigí ataques especiales en grupo y mirá el daño de cada impacto. Nuevos efectos de misiles, escudos y terremotos.",
+        "en": "Choose a country in the campaign and display its flag on human units. Research weapons and abilities in separate buildings, direct group special attacks and see damage on impact. New missile, shield and earthquake effects."
       }
     },
     "windows-x64": {
-      "version": "0.17",
+      "version": "0.18",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Historia reúne el prólogo y las seis cinemáticas de campaña. Hay nuevas escenas de evacuación, edificios más grandes y un aviso de actualizaciones en el inicio.",
-        "en": "Story brings together the prologue and six campaign films. See the new evacuations, larger buildings and an update notice on the home screen."
+        "es": "Elegí tu país en campaña y llevá su bandera en las unidades humanas. Investigá armamento y habilidades en edificios separados, dirigí ataques especiales en grupo y mirá el daño de cada impacto. Nuevos efectos de misiles, escudos y terremotos.",
+        "en": "Choose a country in the campaign and display its flag on human units. Research weapons and abilities in separate buildings, direct group special attacks and see damage on impact. New missile, shield and earthquake effects."
       }
     }
   }
