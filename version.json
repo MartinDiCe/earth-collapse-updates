@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.23.9",
+      "version": "0.24",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Misión 6, Protocolo de silencio. Dos drones de Érebo inutilizan el exoesqueleto de White. La descarga recorre la armadura y le hace soltar el arma. Mejoramos la caminata de White y el desembarco de los tres soldados, con nuevos planos y efectos de sonido.",
-        "en": "Mission 6, Silence Protocol. Two Erebus drones disable White's exosuit. The surge travels through his armor, forcing him to drop his weapon. Improved White's walk and the three soldiers' helicopter disembarkation, with new camera angles and sound effects."
+        "es": "La captura de White estrena planos de la llegada de Érebo, una armadura más detallada y un nuevo penal industrial. Revisamos el color y la iluminación del prólogo y las seis misiones. Se conservan las voces y los subtítulos en español e inglés.",
+        "en": "The capture of White features new shots of the Erebus arrival, a more detailed exosuit and a rebuilt industrial prison. Updated lighting and color across the prologue and six missions, with Spanish and English dialogue and subtitles."
       }
     },
     "windows-x64": {
-      "version": "0.23.9",
+      "version": "0.24",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Misión 6, Protocolo de silencio. Dos drones de Érebo inutilizan el exoesqueleto de White. La descarga recorre la armadura y le hace soltar el arma. Mejoramos la caminata de White y el desembarco de los tres soldados, con nuevos planos y efectos de sonido.",
-        "en": "Mission 6, Silence Protocol. Two Erebus drones disable White's exosuit. The surge travels through his armor, forcing him to drop his weapon. Improved White's walk and the three soldiers' helicopter disembarkation, with new camera angles and sound effects."
+        "es": "La captura de White estrena planos de la llegada de Érebo, una armadura más detallada y un nuevo penal industrial. Revisamos el color y la iluminación del prólogo y las seis misiones. Se conservan las voces y los subtítulos en español e inglés.",
+        "en": "The capture of White features new shots of the Erebus arrival, a more detailed exosuit and a rebuilt industrial prison. Updated lighting and color across the prologue and six missions, with Spanish and English dialogue and subtitles."
       }
     }
   }
