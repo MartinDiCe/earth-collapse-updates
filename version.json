@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.23.4",
+      "version": "0.23.5",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Actualicen todos los equipos para jugar en LAN. Copia local automática de campaña en Descargas. Si Android pide acceso, elegí la copia en Partidas guardadas. El Atlas se fabrica en el hangar de nivel 3. Su explosión afecta a aliados. Mejoras de embarque y vuelo, nuevo panel y velocidad de tanques y aeronaves por separado.",
-        "en": "Update all devices for LAN. Automatic campaign backups in Downloads. If Android needs permission, select your backup in Saved games. Build the Atlas in a level 3 hangar. Its nuclear blast also hits allies. Improved boarding, flight and upgrade panels. Research tank and aircraft speed separately."
+        "es": "Actualicen todos los equipos para jugar en LAN. Nueva caminata del exoesqueleto y escenas de White. Los cazas se acercan para lanzar salvas. Mejoras en los misiles de los tanques y las defensas antiaéreas de ambas facciones. Las oleadas de la misión 3 encuentran rutas hasta las bases fortificadas.",
+        "en": "Update all devices for LAN. New exosuit walk and updated White scenes. Fighters now fly into range before launching a salvo. Improved tank missiles and anti-air defenses for both factions. Mission 3 waves find paths to fortified bases."
       }
     },
     "windows-x64": {
-      "version": "0.23.4",
+      "version": "0.23.5",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Actualicen todos los equipos para jugar en LAN. Copia local automática de campaña en Descargas. Si Android pide acceso, elegí la copia en Partidas guardadas. El Atlas se fabrica en el hangar de nivel 3. Su explosión afecta a aliados. Mejoras de embarque y vuelo, nuevo panel y velocidad de tanques y aeronaves por separado.",
-        "en": "Update all devices for LAN. Automatic campaign backups in Downloads. If Android needs permission, select your backup in Saved games. Build the Atlas in a level 3 hangar. Its nuclear blast also hits allies. Improved boarding, flight and upgrade panels. Research tank and aircraft speed separately."
+        "es": "Actualicen todos los equipos para jugar en LAN. Nueva caminata del exoesqueleto y escenas de White. Los cazas se acercan para lanzar salvas. Mejoras en los misiles de los tanques y las defensas antiaéreas de ambas facciones. Las oleadas de la misión 3 encuentran rutas hasta las bases fortificadas.",
+        "en": "Update all devices for LAN. New exosuit walk and updated White scenes. Fighters now fly into range before launching a salvo. Improved tank missiles and anti-air defenses for both factions. Mission 3 waves find paths to fortified bases."
       }
     }
   }
