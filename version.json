@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.23.7",
+      "version": "0.23.8",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Las médicas libres se acercan a los heridos y los curan automáticamente. El panel muestra los radios de búsqueda y curación. Se corrigió la voz de selección humana y el encuadre de la mina en la misión 4.",
-        "en": "Idle medics now approach and treat wounded infantry automatically. Unit details show search and healing ranges. Updated the Spanish human faction voice and fixed the mine framing in the mission 4 briefing."
+        "es": "Misión 6, Protocolo de silencio. Construí una base y rescatá a White en diez minutos frente a Érebo. Dos cinemáticas nuevas. Pulso y camuflaje pasan al panel de acciones. Ajustamos la retirada, la marcha y las voces de las médicas, el laboratorio y los detalles de White.",
+        "en": "Mission 6, Silence Protocol. Build a base and rescue White from Erebus in ten minutes. Two new cinematics. Pulse and cloak now appear in the action panel. Improved stealth movement, medic voices and stride, the lab and White’s appearance."
       }
     },
     "windows-x64": {
-      "version": "0.23.7",
+      "version": "0.23.8",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Las médicas libres se acercan a los heridos y los curan automáticamente. El panel muestra los radios de búsqueda y curación. Se corrigió la voz de selección humana y el encuadre de la mina en la misión 4.",
-        "en": "Idle medics now approach and treat wounded infantry automatically. Unit details show search and healing ranges. Updated the Spanish human faction voice and fixed the mine framing in the mission 4 briefing."
+        "es": "Misión 6, Protocolo de silencio. Construí una base y rescatá a White en diez minutos frente a Érebo. Dos cinemáticas nuevas. Pulso y camuflaje pasan al panel de acciones. Ajustamos la retirada, la marcha y las voces de las médicas, el laboratorio y los detalles de White.",
+        "en": "Mission 6, Silence Protocol. Build a base and rescue White from Erebus in ten minutes. Two new cinematics. Pulse and cloak now appear in the action panel. Improved stealth movement, medic voices and stride, the lab and White’s appearance."
       }
     }
   }
