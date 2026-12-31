@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.23.6",
+      "version": "0.23.7",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Corregido el cierre de la misión 4 en Android al cargar el convoy. Nuevas voces y escenas de la campaña, con una retirada bajo fuego y daños visibles en la ciudad de White.",
-        "en": "Fixed an Android crash when loading the convoy at the start of mission 4. Updated campaign dialogue, a retreat under fire and visible battle damage in White’s city."
+        "es": "Las médicas libres se acercan a los heridos y los curan automáticamente. El panel muestra los radios de búsqueda y curación. Se corrigió la voz de selección humana y el encuadre de la mina en la misión 4.",
+        "en": "Idle medics now approach and treat wounded infantry automatically. Unit details show search and healing ranges. Updated the Spanish human faction voice and fixed the mine framing in the mission 4 briefing."
       }
     },
     "windows-x64": {
-      "version": "0.23.6",
+      "version": "0.23.7",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Corregido el cierre de la misión 4 en Android al cargar el convoy. Nuevas voces y escenas de la campaña, con una retirada bajo fuego y daños visibles en la ciudad de White.",
-        "en": "Fixed an Android crash when loading the convoy at the start of mission 4. Updated campaign dialogue, a retreat under fire and visible battle damage in White’s city."
+        "es": "Las médicas libres se acercan a los heridos y los curan automáticamente. El panel muestra los radios de búsqueda y curación. Se corrigió la voz de selección humana y el encuadre de la mina en la misión 4.",
+        "en": "Idle medics now approach and treat wounded infantry automatically. Unit details show search and healing ranges. Updated the Spanish human faction voice and fixed the mine framing in the mission 4 briefing."
       }
     }
   }
