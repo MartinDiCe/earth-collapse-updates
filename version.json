@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.23",
+      "version": "0.23.1",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Velocidad y reservas configurables en LAN y Versus IA. Patrulla desde el minimapa, retirada con fuego de cobertura y mejoras en la fabricación de tanques. Pantalla completa y selección rectangular en PC. Progreso de campaña y sonidos en los menús. Actualicen todos antes de jugar en LAN.",
-        "en": "Adjust match speed and reserves in LAN and VS AI. Patrol from the minimap, fire while withdrawing and enjoy smoother tank production. Fullscreen and rectangle selection on PC. Campaign progression and menu sounds. All LAN players must update."
+        "es": "Salas LAN con nombre, lista para unirse, perfiles, IA y velocidad inicial ×2. Iniciá desde dos personas. Usen la misma versión. Nuevo respaldo para crear tanques, acceso al Atlas, niveles de edificios, costos con iconos y mejoras de Historia.",
+        "en": "Named LAN rooms, join list, profiles, AI and ×2 default speed. Start with two players. Use the same version on every device. Added a fallback for tank production, Atlas access, facility upgrades, resource icons and Story playback improvements."
       }
     },
     "windows-x64": {
-      "version": "0.23",
+      "version": "0.23.1",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Velocidad y reservas configurables en LAN y Versus IA. Patrulla desde el minimapa, retirada con fuego de cobertura y mejoras en la fabricación de tanques. Pantalla completa y selección rectangular en PC. Progreso de campaña y sonidos en los menús. Actualicen todos antes de jugar en LAN.",
-        "en": "Adjust match speed and reserves in LAN and VS AI. Patrol from the minimap, fire while withdrawing and enjoy smoother tank production. Fullscreen and rectangle selection on PC. Campaign progression and menu sounds. All LAN players must update."
+        "es": "Salas LAN con nombre, lista para unirse, perfiles, IA y velocidad inicial ×2. Iniciá desde dos personas. Usen la misma versión. Nuevo respaldo para crear tanques, acceso al Atlas, niveles de edificios, costos con iconos y mejoras de Historia.",
+        "en": "Named LAN rooms, join list, profiles, AI and ×2 default speed. Start with two players. Use the same version on every device. Added a fallback for tank production, Atlas access, facility upgrades, resource icons and Story playback improvements."
       }
     }
   }
