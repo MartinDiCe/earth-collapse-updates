@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.23.1",
+      "version": "0.23.3",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Salas LAN con nombre, lista para unirse, perfiles, IA y velocidad inicial ×2. Iniciá desde dos personas. Usen la misma versión. Nuevo respaldo para crear tanques, acceso al Atlas, niveles de edificios, costos con iconos y mejoras de Historia.",
-        "en": "Named LAN rooms, join list, profiles, AI and ×2 default speed. Start with two players. Use the same version on every device. Added a fallback for tank production, Atlas access, facility upgrades, resource icons and Story playback improvements."
+        "es": "Actualicen todos los equipos para jugar en LAN. Ahora se indican los requisitos de cada mejora y los recursos que faltan. Vista previa al construir y puntos de reunión sincronizados. Historia permite deslizar y desbloquea videos con la campaña. Mejoras en la selección de misiones en Android.",
+        "en": "Update every device to play LAN matches. Upgrade requirements and resource shortages are shown in context. Building previews and synchronized rally points are available. Swipe through Story videos as you unlock them in the campaign. Improved mission selection on Android."
       }
     },
     "windows-x64": {
-      "version": "0.23.1",
+      "version": "0.23.3",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "Salas LAN con nombre, lista para unirse, perfiles, IA y velocidad inicial ×2. Iniciá desde dos personas. Usen la misma versión. Nuevo respaldo para crear tanques, acceso al Atlas, niveles de edificios, costos con iconos y mejoras de Historia.",
-        "en": "Named LAN rooms, join list, profiles, AI and ×2 default speed. Start with two players. Use the same version on every device. Added a fallback for tank production, Atlas access, facility upgrades, resource icons and Story playback improvements."
+        "es": "Actualicen todos los equipos para jugar en LAN. Ahora se indican los requisitos de cada mejora y los recursos que faltan. Vista previa al construir y puntos de reunión sincronizados. Historia permite deslizar y desbloquea videos con la campaña. Mejoras en la selección de misiones en Android.",
+        "en": "Update every device to play LAN matches. Upgrade requirements and resource shortages are shown in context. Building previews and synchronized rally points are available. Swipe through Story videos as you unlock them in the campaign. Improved mission selection on Android."
       }
     }
   }
