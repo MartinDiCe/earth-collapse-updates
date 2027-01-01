@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.25.2",
+      "version": "0.25.3",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "El general Night te guía por radio al empezar la campaña, con voz y subtítulos en español e inglés. Las nuevas marcas señalan unidades, edificios y botones. Podés saltar cada mensaje u ocultar la guía sin perder el progreso.",
-        "en": "General Night guides you by radio at the start of the campaign, with voice and subtitles in English and Spanish. Animated markers highlight units, buildings and controls. Skip a message or hide the guide without losing progress."
+        "es": "Empezá la misión 1 con cinco recolectores. Elegí la carga y las reservas de campaña entre ×1, ×2, ×4 y ×8. Seguí el mineral y los cilindros desde la extracción hasta la descarga. Night da nuevas órdenes por radio en las misiones 1 y 2. Creá salas LAN abiertas o con clave.",
+        "en": "Start mission 1 with five collectors. Choose campaign cargo and reserves from ×1, ×2, ×4 and ×8. Follow ore and cylinders from extraction to delivery. Night gives new radio orders in missions 1 and 2. Host open or password-protected LAN rooms."
       }
     },
     "windows-x64": {
-      "version": "0.25.2",
+      "version": "0.25.3",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "El general Night te guía por radio al empezar la campaña, con voz y subtítulos en español e inglés. Las nuevas marcas señalan unidades, edificios y botones. Podés saltar cada mensaje u ocultar la guía sin perder el progreso.",
-        "en": "General Night guides you by radio at the start of the campaign, with voice and subtitles in English and Spanish. Animated markers highlight units, buildings and controls. Skip a message or hide the guide without losing progress."
+        "es": "Empezá la misión 1 con cinco recolectores. Elegí la carga y las reservas de campaña entre ×1, ×2, ×4 y ×8. Seguí el mineral y los cilindros desde la extracción hasta la descarga. Night da nuevas órdenes por radio en las misiones 1 y 2. Creá salas LAN abiertas o con clave.",
+        "en": "Start mission 1 with five collectors. Choose campaign cargo and reserves from ×1, ×2, ×4 and ×8. Follow ore and cylinders from extraction to delivery. Night gives new radio orders in missions 1 and 2. Host open or password-protected LAN rooms."
       }
     }
   }
