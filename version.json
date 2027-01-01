@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.24",
+      "version": "0.25",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "La captura de White estrena planos de la llegada de Érebo, una armadura más detallada y un nuevo penal industrial. Revisamos el color y la iluminación del prólogo y las seis misiones. Se conservan las voces y los subtítulos en español e inglés.",
-        "en": "The capture of White features new shots of the Erebus arrival, a more detailed exosuit and a rebuilt industrial prison. Updated lighting and color across the prologue and six missions, with Spanish and English dialogue and subtitles."
+        "es": "La campaña ahora conserva tu base, mejoras y supervivientes entre las misiones 1, 2 y 3. Recolectá al doble, aprendé a producir tu primer tanque y prepará a tus cazas para el asedio. Incluye las escenas de la captura de White y voces y subtítulos en español e inglés.",
+        "en": "Carry your base, upgrades and survivors through missions 1–3. Gather twice as much per trip, learn to build your first tank and prepare your fighters for the siege. Includes the capture of White with English and Spanish voices and subtitles."
       }
     },
     "windows-x64": {
-      "version": "0.24",
+      "version": "0.25",
       "url": "https://diceprojects.itch.io/earth-collapse",
       "notes": {
-        "es": "La captura de White estrena planos de la llegada de Érebo, una armadura más detallada y un nuevo penal industrial. Revisamos el color y la iluminación del prólogo y las seis misiones. Se conservan las voces y los subtítulos en español e inglés.",
-        "en": "The capture of White features new shots of the Erebus arrival, a more detailed exosuit and a rebuilt industrial prison. Updated lighting and color across the prologue and six missions, with Spanish and English dialogue and subtitles."
+        "es": "La campaña ahora conserva tu base, mejoras y supervivientes entre las misiones 1, 2 y 3. Recolectá al doble, aprendé a producir tu primer tanque y prepará a tus cazas para el asedio. Incluye las escenas de la captura de White y voces y subtítulos en español e inglés.",
+        "en": "Carry your base, upgrades and survivors through missions 1–3. Gather twice as much per trip, learn to build your first tank and prepare your fighters for the siege. Includes the capture of White with English and Spanish voices and subtitles."
       }
     }
   }
