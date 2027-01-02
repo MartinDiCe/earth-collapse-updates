@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.26.2",
-      "url": "https://diceprojects.itch.io/earth-collapse",
+      "version": "0.26.17",
+      "url": "https://earthcollapsegame.com/#downloads",
       "notes": {
-        "es": "Creá tu cuenta para sincronizar tu progreso y jugar online en salas abiertas o con clave. Para cambiar de dispositivo, confirmá el cierre de la sesión anterior. Las próximas actualizaciones se descargan desde earthcollapsegame.com.",
-        "en": "Create an account to sync your progress and play online in open or password-protected rooms. Confirm before moving your session to another device. Future updates are available from earthcollapsegame.com."
+        "es": "Voz opcional en LAN e Internet, con controles separados para escuchar, hablar y ajustar la mezcla. Equipos 2 contra 2 y 1 contra 2, señales tácticas, avisos de construcción y ranking por país con bandera opcional.",
+        "en": "Optional LAN and online voice chat with separate listening, microphone and volume controls. Play 2v2 or 1v2, use tactical signals, hear construction alerts and opt in to national rankings."
       }
     },
     "windows-x64": {
-      "version": "0.26.2",
-      "url": "https://diceprojects.itch.io/earth-collapse",
+      "version": "0.26.17",
+      "url": "https://earthcollapsegame.com/#downloads",
       "notes": {
-        "es": "Creá tu cuenta para sincronizar tu progreso y jugar online en salas abiertas o con clave. Para cambiar de dispositivo, confirmá el cierre de la sesión anterior. Las próximas actualizaciones se descargan desde earthcollapsegame.com.",
-        "en": "Create an account to sync your progress and play online in open or password-protected rooms. Confirm before moving your session to another device. Future updates are available from earthcollapsegame.com."
+        "es": "Voz opcional en LAN e Internet, con controles separados para escuchar, hablar y ajustar la mezcla. Equipos 2 contra 2 y 1 contra 2, señales tácticas, avisos de construcción y ranking por país con bandera opcional.",
+        "en": "Optional LAN and online voice chat with separate listening, microphone and volume controls. Play 2v2 or 1v2, use tactical signals, hear construction alerts and opt in to national rankings."
       }
     }
   }
