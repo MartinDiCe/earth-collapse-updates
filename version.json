@@ -2,19 +2,19 @@
   "schema": 1,
   "channels": {
     "android-arm64": {
-      "version": "0.26.18",
+      "version": "0.26.19",
       "url": "https://earthcollapsegame.com/#downloads",
       "notes": {
-        "es": "Ranking en el menú principal, 24 retratos de soldados y emblemas que conservás al subir de rango. Elegí entre 12 frases de radio en todos contra todos. Mejoras para reducir cortes y ruido en la voz de LAN e Internet. La campaña te guía del primer fusilero a la refinería y muestra cómo mover el mapa con dos dedos.",
-        "en": "Open the leaderboard from the main menu. Choose from 24 new soldier portraits and keep earned rank badges. Pick one of 12 free-for-all radio lines. Improved voice buffering and noise filtering in LAN and online matches. Campaign tips cover two-finger panning and the first rifleman and refinery."
+        "es": "Elegí tu bandera en el desplegable antes de crear la sala o durante la espera en LAN e Internet. Ajustamos la voz para tolerar mejor las pausas entre paquetes y evitar cortes al hablar en voz baja.",
+        "en": "Pick a flag from the dropdown before creating a room or while waiting in a LAN or online lobby. Voice playback now tolerates longer gaps between packets and keeps softer speech from cutting out."
       }
     },
     "windows-x64": {
-      "version": "0.26.18",
+      "version": "0.26.19",
       "url": "https://earthcollapsegame.com/#downloads",
       "notes": {
-        "es": "Ranking en el menú principal, 24 retratos de soldados y emblemas que conservás al subir de rango. Elegí entre 12 frases de radio en todos contra todos. Mejoras para reducir cortes y ruido en la voz de LAN e Internet. La campaña te guía del primer fusilero a la refinería y muestra cómo mover el mapa con dos dedos.",
-        "en": "Open the leaderboard from the main menu. Choose from 24 new soldier portraits and keep earned rank badges. Pick one of 12 free-for-all radio lines. Improved voice buffering and noise filtering in LAN and online matches. Campaign tips cover two-finger panning and the first rifleman and refinery."
+        "es": "Elegí tu bandera en el desplegable antes de crear la sala o durante la espera en LAN e Internet. Ajustamos la voz para tolerar mejor las pausas entre paquetes y evitar cortes al hablar en voz baja.",
+        "en": "Pick a flag from the dropdown before creating a room or while waiting in a LAN or online lobby. Voice playback now tolerates longer gaps between packets and keeps softer speech from cutting out."
       }
     }
   }
